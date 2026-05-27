@@ -1,0 +1,15 @@
+app = "udp-test-zomboid"
+primary_region = "arn"
+
+[build]
+
+[[services]]
+  internal_port = 17261
+  protocol = "udp"
+
+  [[services.ports]]
+    port = 17261
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "256mb"
